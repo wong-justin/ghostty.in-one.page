@@ -4,15 +4,23 @@ import { Aside } from '@astrojs/starlight/components';
 https://raw.githubusercontent.com/ghostty-org/website/refs/heads/main/docs/config/reference.mdx
 */}
 
+{/*
+TODO: put platform-exclusive options/sentences in eg. <span/div class="only-macos"></span/div>
+easier if sentences each get their own line
+*/}
+
 ### [abnormal-command-exit-runtime](#abnormal-command-exit-runtime)
 
 The number of milliseconds of runtime below which we consider a process exit
 to be abnormal. This is used to show an error message when the process exits
 too quickly.
 
-On Linux, this must be paired with a non-zero exit code. On macOS, we allow
+On Linux, this must be paired with a non-zero exit code. 
+On macOS, we allow
 any exit code because of the way shell processes are launched via the login
 command.
+
+
 
 ---
 
