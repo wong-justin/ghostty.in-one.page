@@ -1,4 +1,4 @@
-beware, lots of ugliness: some hard-coding, lots of copy-paste from ghostty docs, some unneccesary artifacts from prototyping, some typos
+beware, lots of ugliness: some hard-coding, lots of copy-paste from 1.1.2 ghostty docs, some unneccesary artifacts from prototyping, some typos
 
 using project structure of `npm create astro@latest -- --template starlight`
 
@@ -23,3 +23,6 @@ and static assets like favicons apparently go in public/. :shrug:
 
 
 
+there were some changes from 1.1.2 to 1.1.3
+- keybinds moved from `ghostty +show-config` to `ghostty +list-keybinds`
+...
